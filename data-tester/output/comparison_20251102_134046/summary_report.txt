@@ -1,0 +1,67 @@
+DATA COMPARISON SUMMARY REPORT
+==================================================
+
+Comparison Timestamp: 2025-11-02T13:40:46.146352
+
+RECORD COUNTS:
+--------------------
+Total Source Records:     20
+Total Target Records:     22
+Matched Records:          0
+Mismatched Records:       20
+Source-Only Records:      0
+Target-Only Records:      2
+
+COMPARISON METRICS:
+--------------------
+Overall Match Rate:       0.00%
+Source Data Coverage:     100.00%
+Target Data Coverage:     90.91%
+
+COLUMN-LEVEL ANALYSIS:
+-------------------------
+first_name:
+  Total Comparisons: 20
+  Mismatches:        20
+  Match Rate:        0.00%
+
+last_name:
+  Total Comparisons: 20
+  Mismatches:        20
+  Match Rate:        0.00%
+
+email_address:
+  Total Comparisons: 20
+  Mismatches:        0
+  Match Rate:        100.00%
+
+department_name:
+  Total Comparisons: 20
+  Mismatches:        3
+  Match Rate:        85.00%
+
+salary_amount:
+  Total Comparisons: 20
+  Mismatches:        0
+  Match Rate:        100.00%
+
+hire_date:
+  Total Comparisons: 20
+  Mismatches:        0
+  Match Rate:        100.00%
+
+manager_id:
+  Total Comparisons: 20
+  Mismatches:        0
+  Match Rate:        100.00%
+
+office_location:
+  Total Comparisons: 20
+  Mismatches:        0
+  Match Rate:        100.00%
+
+employment_status:
+  Total Comparisons: 20
+  Mismatches:        1
+  Match Rate:        95.00%
+

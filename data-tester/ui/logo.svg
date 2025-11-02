@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- Data Sheet 1 (Left) -->
+  <rect x="6" y="12" width="14" height="18" fill="#3498db" stroke="#2980b9" stroke-width="1" rx="2"/>
+  <line x1="8" y1="16" x2="18" y2="16" stroke="white" stroke-width="1.5"/>
+  <line x1="8" y1="19" x2="16" y2="19" stroke="white" stroke-width="1"/>
+  <line x1="8" y1="22" x2="17" y2="22" stroke="white" stroke-width="1"/>
+  <line x1="8" y1="25" x2="15" y2="25" stroke="white" stroke-width="1"/>
+  
+  <!-- Data Sheet 2 (Right) -->
+  <rect x="28" y="12" width="14" height="18" fill="#2c3e50" stroke="#34495e" stroke-width="1" rx="2"/>
+  <line x1="30" y1="16" x2="40" y2="16" stroke="#ecf0f1" stroke-width="1.5"/>
+  <line x1="30" y1="19" x2="38" y2="19" stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="30" y1="22" x2="39" y2="22" stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="30" y1="25" x2="37" y2="25" stroke="#bdc3c7" stroke-width="1"/>
+  
+  <!-- Comparison Arrows -->
+  <path d="M21 18 L26 18 L24 16 M26 18 L24 20" stroke="#f39c12" stroke-width="2" fill="none"/>
+  <path d="M27 22 L22 22 L24 20 M22 22 L24 24" stroke="#f39c12" stroke-width="2" fill="none"/>
+  
+  <!-- Magnifying Glass -->
+  <circle cx="36" cy="36" r="6" fill="none" stroke="#27ae60" stroke-width="2"/>
+  <line x1="40.5" y1="40.5" x2="44" y2="44" stroke="#27ae60" stroke-width="2"/>
+  
+  <!-- Checkmark inside magnifying glass -->
+  <path d="M33 36 L35 38 L39 34" stroke="#27ae60" stroke-width="2" fill="none"/>
+</svg>

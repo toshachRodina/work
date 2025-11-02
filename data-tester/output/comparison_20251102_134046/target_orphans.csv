@@ -1,0 +1,3 @@
+employee_id,first_name_source,last_name_source,email_address_source,department_name_source,salary_amount_source,hire_date_source,manager_id_source,office_location_source,employment_status_source,first_name_target,last_name_target,email_address_target,department_name_target,salary_amount_target,hire_date_target,manager_id_target,office_location_target,employment_status_target
+E021,,,,,,,,,,Thomas,Wright,thomas.wright@company.com,IT,77000,2023-03-15,M006,Seattle,Active
+E022,,,,,,,,,,Rachel,Lopez,rachel.lopez@company.com,Marketing,69500,2022-08-12,M002,Los Angeles,Active

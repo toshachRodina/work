@@ -1,0 +1,23 @@
+staff_id,fname,lname,email,dept,annual_salary,start_date,supervisor_id,location,status
+E001,John,Smith,john.smith@company.com,Engineering,75000,2022-01-15,M001,New York,Active
+E002,Sarah,Johnson,sarah.johnson@company.com,Marketing,68000,2021-03-22,M002,Los Angeles,Active
+E003,Michael,Brown,michael.brown@company.com,Engineering,82000,2020-07-10,M001,New York,Active
+E004,Emily,Davis,emily.davis@company.com,HR,55000,2023-02-01,M003,Chicago,Active
+E005,David,Wilson,david.wilson@company.com,Sales,72000,2021-11-30,M004,Miami,Active
+E006,Lisa,Anderson,lisa.anderson@company.com,Engineering,78000,2022-05-18,M001,New York,Active
+E007,Robert,Taylor,robert.taylor@company.com,Finance,65000,2020-09-12,M005,Boston,Active
+E008,Jennifer,Martinez,jennifer.martinez@company.com,Marketing,71000,2021-08-25,M002,Los Angeles,Active
+E009,Christopher,Garcia,christopher.garcia@company.com,Sales,69000,2022-12-03,M004,Miami,Active
+E010,Amanda,Rodriguez,amanda.rodriguez@company.com,HR,58000,2023-01-20,M003,Chicago,Active
+E011,Matthew,Lee,matthew.lee@company.com,Engineering,85000,2019-04-15,M001,New York,Active
+E012,Jessica,White,jessica.white@company.com,Finance,67000,2021-06-08,M005,Boston,Active
+E013,Daniel,Harris,daniel.harris@company.com,Marketing,73000,2020-10-30,M002,Los Angeles,Active
+E014,Ashley,Clark,ashley.clark@company.com,Sales,70000,2022-03-14,M004,Miami,Active
+E015,James,Lewis,james.lewis@company.com,Engineering,80000,2021-01-25,M001,New York,Terminated
+E016,Stephanie,Walker,stephanie.walker@company.com,HR,60000,2023-04-10,M003,Chicago,Active
+E017,Kevin,Hall,kevin.hall@company.com,Finance,66000,2020-12-18,M005,Boston,Active
+E018,Michelle,Allen,michelle.allen@company.com,Marketing,74000,2021-09-05,M002,Los Angeles,Active
+E019,Brian,Young,brian.young@company.com,Sales,68500,2022-07-22,M004,Miami,Active
+E020,Nicole,King,nicole.king@company.com,Engineering,79000,2020-02-28,M001,New York,Active
+E021,Thomas,Wright,thomas.wright@company.com,IT,77000,2023-03-15,M006,Seattle,Active
+E022,Rachel,Lopez,rachel.lopez@company.com,Marketing,69500,2022-08-12,M002,Los Angeles,Active

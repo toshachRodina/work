@@ -1,0 +1,76 @@
+{
+  "comparison_info": {
+    "timestamp": "2025-11-02T13:42:26.873237",
+    "total_source_records": 20,
+    "total_target_records": 22,
+    "comparison_engine_version": "1.0",
+    "test_name": ""
+  },
+  "generated_reports": {
+    "summary_report": "output\\comparison_20251102_134226\\summary_report.txt",
+    "mismatch_report": "output\\comparison_20251102_134226\\mismatch_report.xlsx",
+    "target_orphan_report": "output\\comparison_20251102_134226\\target_orphans.csv"
+  },
+  "output_directory": "output\\comparison_20251102_134226",
+  "summary_statistics": {
+    "comparison_timestamp": "2025-11-02T13:42:26.873237",
+    "total_source_records": 20,
+    "total_target_records": 22,
+    "matched_records": 0,
+    "mismatched_records": 20,
+    "source_only_records": 0,
+    "target_only_records": 2,
+    "match_rate_percentage": 0.0,
+    "data_completeness": {
+      "source_coverage": 100.0,
+      "target_coverage": 90.9090909090909
+    },
+    "column_analysis": {
+      "first_name": {
+        "total_comparisons": 20,
+        "mismatches": 20,
+        "match_rate": 0.0
+      },
+      "last_name": {
+        "total_comparisons": 20,
+        "mismatches": 20,
+        "match_rate": 0.0
+      },
+      "email_address": {
+        "total_comparisons": 20,
+        "mismatches": 0,
+        "match_rate": 100.0
+      },
+      "department_name": {
+        "total_comparisons": 20,
+        "mismatches": 3,
+        "match_rate": 85.0
+      },
+      "salary_amount": {
+        "total_comparisons": 20,
+        "mismatches": 0,
+        "match_rate": 100.0
+      },
+      "hire_date": {
+        "total_comparisons": 20,
+        "mismatches": 0,
+        "match_rate": 100.0
+      },
+      "manager_id": {
+        "total_comparisons": 20,
+        "mismatches": 0,
+        "match_rate": 100.0
+      },
+      "office_location": {
+        "total_comparisons": 20,
+        "mismatches": 0,
+        "match_rate": 100.0
+      },
+      "employment_status": {
+        "total_comparisons": 20,
+        "mismatches": 1,
+        "match_rate": 95.0
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# Data Comparison Utility - Dependencies
+# Core data processing
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# GUI enhancements (optional but recommended for better styling)
+ttkthemes>=3.2.2
+
+# Packaging (for creating executable)
+pyinstaller>=5.13.0
+
+# Development and testing (optional)
+pytest>=7.4.0
+pytest-cov>=4.1.0
