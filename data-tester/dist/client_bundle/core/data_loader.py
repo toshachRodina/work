@@ -73,7 +73,7 @@ def load_file(file_path: Union[str, Path]) -> pd.DataFrame:
             # Load CSV file with pandas
             df = pd.read_csv(
                 file_path,
-                encoding='utf-8',
+                encoding='utf-8-sig', #encoding='utf-8',
                 # Handle various CSV formats
                 sep=None,  # Auto-detect separator
                 engine='python',  # More flexible parsing
